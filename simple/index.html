@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Profile Card</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <div class="card">
+      <div class="photo-wrapper">
+        <img src="profile.jpg" alt="profile" class="photo" />
+      </div>
+
+      <div class="card-body">
+        <div class="header">
+          <h1 class="name">Sophie Bennett</h1>
+          <span class="verified" title="Verified">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="12" r="12" fill="#2ECC71"/>
+              <path d="M17 8l-6.2 8L7 12.6" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </div>
+
+        <p class="role">Product Designer who focuses on simplicity &amp; usability.</p>
+
+        <div class="meta">
+          <div class="meta-left">
+            <div class="meta-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 12a4 4 0 100-8 4 4 0 000 8zM4 20a8 8 0 0116 0" stroke="#8a8a8a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>312</span>
+            </div>
+
+            <div class="meta-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M14 2H6a2 2 0 00-2 2v14" stroke="#8a8a8a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 2v6h6" stroke="#8a8a8a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>48</span>
+            </div>
+          </div>
+
+          <div class="meta-right">
+            <button id="followBtn" class="follow">
+              <span class="plus">＋</span>
+              <span class="text">Follow</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
